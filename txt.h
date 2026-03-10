@@ -30,7 +30,7 @@ std::string AI(std::string user_input) {
 
         struct curl_slist* headers = nullptr;
         headers = curl_slist_append(headers, "Content-Type: application/json");
-        headers = curl_slist_append(headers, "Authorization: Bearer c58eb46c-548f-400c-ad55-e89036cc2d76");
+        headers = curl_slist_append(headers, "Authorization: Bearer");
         curl_easy_setopt(curl, CURLOPT_HTTPHEADER, headers);
 
         // const char* json_data = R"({
